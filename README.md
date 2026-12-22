@@ -12,8 +12,8 @@ Single-file marketing site for RSRS, a voice agent that answers inbound calls fo
 ## Run it locally
 
 ```bash
-git clone https://github.com/Dattam327/github.io.git
-cd github.io
+git clone https://github.com/Dattam327/rsrs-site.git
+cd rsrs-site
 python3 -m http.server 8000
 # open http://localhost:8000
 ```
